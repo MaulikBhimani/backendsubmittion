@@ -1,4 +1,3 @@
-// app/api/auth/signup/route.js
 import { prisma } from "@/lib/prisma";
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
